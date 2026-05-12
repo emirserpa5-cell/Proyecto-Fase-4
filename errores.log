@@ -1,0 +1,5 @@
+ERROR:root:'Reserva' object has no attribute 'calcular_total'
+2026-05-11 21:39:54,385 - ERROR - Fallo registro cliente 'Ana Gómez': El correo 'correo-falso' no tiene un formato válido.
+2026-05-11 21:39:54,386 - ERROR - Fallo registro cliente 'Lu': El nombre debe tener al menos 3 caracteres.
+2026-05-11 21:39:54,388 - ERROR - Datos inválidos en servicio 'Proyector HD': El costo base debe ser mayor a 0.
+2026-05-11 21:39:54,391 - ERROR - Error de reserva: La duración de la reserva debe ser mayor a 0.
